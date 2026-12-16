@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title">
+<title id="title">PeyKey — PJ's profile banner with a keyboard keycap</title>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#F1ECFF"/><stop offset="1" stop-color="#DFE5FD"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#635789" opacity=".23"/></pattern><clipPath id="frame"><rect x="1" y="1" width="958" height="308" rx="28"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="960" height="310" fill="url(#paper)"/><rect x="576" width="384" height="310" fill="url(#grid)"/><circle cx="765" cy="164" r="115" fill="#C7BBFA"/><circle cx="765" cy="164" r="100" fill="none" stroke="#F3F0FF" stroke-width="2"/>
+<path d="M548 56v198" stroke="#B9AED7" stroke-width="1"/><path d="M64 252h445" stroke="#B9AED7" stroke-width="1"/>
+<rect x="65" y="58" width="41" height="25" rx="12.5" fill="#282143"/><text x="85.5" y="76" text-anchor="middle" fill="#F4EEFF" font-family="monospace" font-size="15" font-weight="700">PJ</text>
+<text x="64" y="172" fill="#261E42" font-family="system-ui, sans-serif" font-size="87" font-weight="750" letter-spacing="-5">Pey<tspan fill="#54458F">Key</tspan></text>
+<text x="68" y="218" fill="#473B62" font-family="system-ui, sans-serif" font-size="25" font-weight="520">Java Backend &amp; AI Applications</text>
+<g transform="rotate(-13 765 157)"><rect x="679" y="94" width="180" height="148" rx="38" fill="#32254E" opacity=".11"/><rect x="678" y="78" width="174" height="146" rx="35" fill="#56477F"/><rect x="675" y="70" width="174" height="142" rx="35" fill="#9B82DF" stroke="#3C2D64" stroke-width="2"/><rect x="692" y="81" width="140" height="111" rx="25" fill="#FAF6FF" stroke="#D9CFF5" stroke-width="2"/><text x="762" y="153" text-anchor="middle" fill="#34244F" font-family="system-ui, sans-serif" font-size="47" font-weight="720">Key</text></g>
+<path d="M881 66v22m-11-11h22M652 216v18m-9-9h18" stroke="#54458F" stroke-width="2" stroke-linecap="round"/><circle cx="896" cy="226" r="5" fill="#54458F"/><circle cx="622" cy="93" r="4" fill="#54458F"/>
+</g><rect x="1" y="1" width="958" height="308" rx="28" fill="none" stroke="#C2B9DD" stroke-width="2"/></svg>
